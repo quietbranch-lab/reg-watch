@@ -14760,5 +14760,16 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-01"
+},
+"https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html|2026-12-01": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-01"
+},
+"https://www.mhlw.go.jp/stf/newpage_77603.html|2026-11-30": {
+"summary": "厚生労働省の医道審議会部会による、医師国家試験の改善に向けた報告書案等の検討資料です。主な対象は医学教育や試験実施に関わる実務者で、医師国家試験の出題基準や臨床研修の到達目標、医学教育モデル・コア・カリキュラムとの整合性を含めた試験の改善内容が検討されています。具体的な変更時期や詳細は添付の報告書案に記載されていますが、令和6年版出題基準等に基づいた試験のあり方が議論の柱となっています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-01"
 }
 }

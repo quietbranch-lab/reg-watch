@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 18:26",
+ "generated_at": "2026-12-01 19:48",
  "generated_date": "2026-12-01",
  "previous_generated_at": "2026-11-30 12:23",
  "new_since": "2026-11-30",
@@ -159,6 +159,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
+     "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html",
+     "date": "2026-12-01",
+     "first_seen": "2026-12-01",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
     {
      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
      "url": "https://www.mof.go.jp/public_relations/conference/my20261201.html",
@@ -688,15 +697,6 @@
      "first_seen": "2026-11-21",
      "is_new": false,
      "summary": "財務省・金融庁は、楽天証券に対し、最大1,572万口座の情報漏洩事案に関する報告徴求命令を11月19日に発出しました。同社には事実関係や原因分析、再発防止策の報告を求めており、内容を踏まえ厳正に対応します。また、令和9年度税制改正に向け、個人向け国債の税制優遇是正や非上場株式の評価見直しを検討します。調布市の国有地売却については、都市公園としての公共性を確認済みであり適切との認識を示しました。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "関税・外国為替等審議会 第70回外国為替等分科会議事録",
-     "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-foreign_exchange/proceedings/proceedings/20261118185608.html",
-     "date": "2026-11-20",
-     "first_seen": "2026-11-21",
-     "is_new": false,
-     "summary": "財務省の外国為替等分科会が、委員や関係省庁担当者に対し、国際金融情勢とマネロン対策の現状を報告した議事録です。主な変更点は、2028年夏頃のFATF第5次対日相互審査に向け、G7で日本のみ未整備である「法人の実質的支配者（BO）情報の届出義務化」のための新法制定を早急に進める方針が示されたことです。実務者は、法人情報の登録義務化や、輸出規制・金融教育等の国際合意への対応に留意が必要です。",
      "summary_status": "ok"
     }
    ]
@@ -2529,6 +2529,15 @@
      "summary_status": "ok"
     },
     {
+     "title": "医道審議会医師分科会医師国家試験等改善検討部会",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77603.html",
+     "date": "2026-11-30",
+     "first_seen": "2026-12-01",
+     "is_new": true,
+     "summary": "厚生労働省の医道審議会部会による、医師国家試験の改善に向けた報告書案等の検討資料です。主な対象は医学教育や試験実施に関わる実務者で、医師国家試験の出題基準や臨床研修の到達目標、医学教育モデル・コア・カリキュラムとの整合性を含めた試験の改善内容が検討されています。具体的な変更時期や詳細は添付の報告書案に記載されていますが、令和6年版出題基準等に基づいた試験のあり方が議論の柱となっています。",
+     "summary_status": "ok"
+    },
+    {
      "title": "医療施設動態調査（令和8(2026)年9月末概数）",
      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2609.html",
      "date": "2026-11-30",
@@ -2940,15 +2949,6 @@
      "first_seen": "2026-11-26",
      "is_new": false,
      "summary": "本文を取得できませんでした",
-     "summary_status": "ok"
-    },
-    {
-     "title": "採用情報（任期付職員（調査分析専門官又は主査）募集情報）",
-     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-syakai-chousabunsekisenmonkan.html",
-     "date": "2026-11-25",
-     "first_seen": "2026-11-25",
-     "is_new": false,
-     "summary": "厚生労働省社会・援護局総務課自殺対策推進室の任期付職員（調査分析専門官又は主査）を希望する者を対象に、自殺に関する調査・統計分析や政策評価等の業務を行う常勤の国家公務員を1名募集するもの。応募期間は令和8年11月25日から同年12月18日必着。雇用期間は令和9年4月1日から令和14年3月31日まで。",
      "summary_status": "ok"
     }
    ]

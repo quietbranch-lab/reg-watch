@@ -15479,5 +15479,57 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-04"
+},
+"https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv|2026-12-07": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-07"
+},
+"https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html|2026-12-07": {
+"summary": "財務省は2026年12月7日、同年11月末時点の外貨準備等の状況を公表しました。11月末の外貨準備高は1兆1,684億5,800万ドルで、前月末比で106億6,100万ドル減少しました。文書には、外貨準備の内訳（証券、預金、金等）や、短期の外貨建債務、偶発債務の状況が詳細に記載されています。為替相場や国際金融市場に関与する実務者が、我が国の外貨資産の保有・運用状況を把握するための資料です。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"https://www.fsa.go.jp/sesc/actions/shinsa.html|2026-12-04": {
+"summary": "証券取引等監視委員会が公表した、令和8年10月末時点の取引審査の実施状況および情報受付状況に関する更新情報です。市場分析審査や取引審査の進捗に加え、一般から寄せられた情報の受付状況が更新されました。また、MBO（経営陣による買収）の実施に伴い設立される新会社（SPC）に関するお知らせも掲載されています。市場監視や取引審査の実務担当者、MBO関連の案件に携わる担当者が対象となります。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf|2026-12-07": {
+"summary": "日本銀行が公表した2026年11月の「マネタリーベースと日本銀行の取引」に関する統計データ。長期国債、日本銀行券発行高、日銀当座預金などの月末残高（ストック表）および月中増減額（フロー表）を掲載している。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf|2026-12-07": {
+"summary": "日本銀行が公表した、2026年11月における政府との取引実績に関する統計資料です。政府短期証券の引受や国債の売買、現先取引等の月末残高（ストック）および月中の増減額（フロー）が示されています。主な動きとして、対国債整理基金の長期国債売現先残高が11月末時点で39兆6,261億円となり、月中では8兆6,269億円増加しました。金融市場や国債需給に関わる実務者向けの参照データです。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx|2026-12-07": {
+"summary": "財務省が公表した、2024年11月における国債の入札・発行等のオペレーション計画です。主な内容は、カレンダー形式による国債の入札日、発行日、および国庫短期証券の入札予定の提示です。実務上の変更点ではなく、11月期の具体的な実施スケジュールを通知するものです。11月1日から同月末までの各案件の執行予定が定められています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"https://www.ppc.go.jp/news/recruit/term-contract?ref=tninf|2026-12-07": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/newpage_77820.html|2026-12-07": {
+"summary": "社会保障審議会が令和8年12月7日に開催した会議の資料です。介護保険制度の持続可能性確保に向けた「給付と負担」の見直し、介護予防・日常生活支援総合事業の充実、介護現場における事故防止の推進等が主な議題です。第1号保険料の標準段階に関する補足資料も含まれます。介護保険制度の運営に関わる自治体や介護サービス事業者の担当者に向けた、今後の制度改正や運用改善の方向性を示す内容となっています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html|2026-12-07": {
+"summary": "社会保障審議会介護保険部会の開催状況等を掲載するページであり、実務者の担当業務に関わる具体的な制度変更や施行日の記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
 }
 }

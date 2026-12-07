@@ -15531,5 +15531,52 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-07"
+},
+"https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html|2026-12-07": {
+"summary": "障害のある方を対象に、財務省本庁舎および会計センターでの非常勤職員（事務補助員・事務補佐員）の募集情報をお知らせする文書です。現在、常勤職員の募集はなく、非常勤の事務補助員および事務補佐員が募集されています。変更時期や具体的な開始日は記載されていません。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html|2026-12-07": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/newpage_77846.html|2026-12-07": {
+"summary": "厚生労働省社会・援護局総務課自殺対策推進室による「第14回自殺総合対策の推進に関する有識者会議」の開催案内文書。関係団体等ヒアリングや見直しに向けた検討の視点等を議題とし、令和8年12月7日16時00分から18時00分にZoomウェビナーでライブ配信される。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-harasumentotaisakukan.html|2026-12-07": {
+"summary": "厚生労働省がハラスメント対策官（任期付職員）を1名募集する文書。職務内容は省内のハラスメント相談・公益通報、服務・倫理等研修、分限・懲戒等。応募資格は、大卒以上、労働問題関係の実務経験4年以上または社労士資格を有し、大卒後18年以上の職務経験等がある者。雇用期間は令和9年4月1日（以降で調整）から令和11年3月31日まで。応募期間は令和8年12月7日から同年12月21日必着。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/toukei/list/30-1b.html|2026-12-07": {
+"summary": "毎月勤労統計調査を利用する者を対象とした、過去の統計データの正誤情報一覧ページである。令和８年１２月７日に公表された「毎月勤労統計調査地方調査令和８年１月分～４月分結果の一部訂正について」をはじめ、過去の調査結果や掲載表における訂正情報が掲載されている。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakusenmonkan.html|2026-12-07": {
+"summary": "厚生労働省がサイバーセキュリティ対策専門官（任期付職員・2名）を募集する文書。情報セキュリティ施策の計画策定、システム調達の助言、インシデント対処支援等の業務を行う。応募資格は、大卒等かつIT・セキュリティ分野の資格と4年以上の実務経験者。雇用期間は令和9年4月1日～令和11年3月31日。応募期間は令和8年12月7日～12月25日必着。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-cybersecuritytaisakushidoukan.html|2026-12-07": {
+"summary": "厚生労働省が、サイバーセキュリティ対策指導官（任期付職員）1名を募集する文書です。IT・セキュリティ分野の高度な資格と実務経験4年以上、大学卒業後18年以上の職務経験を持つ方が対象です。業務内容は規定整備、CSIRT体制構築、インシデント対処、再発防止策策定等です。雇用期間は令和9年4月1日から令和11年3月31日まで。応募期間は令和8年12月7日から12月25日までとなっています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-07"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shinrisitsuchouhosa.html|2026-12-07": {
+"summary": "弁護士資格を持ち法律事務所での実務経験がある方を対象に、厚生労働省が大臣官房総務課審理室長補佐（任期付職員）を1名募集する文書。行政不服審査法、情報公開法、個人情報保護法等に関する法的助言等の業務を行う。雇用期間は令和9年4月1日～令和11年3月31日（調整により始期変更あり）。応募期間は令和8年12月7日～12月21日必着。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-07"
 }
 }

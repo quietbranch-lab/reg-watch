@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 15:14",
+ "generated_at": "2026-12-08 15:47",
  "generated_date": "2026-12-08",
  "previous_generated_at": "2026-12-07 12:24",
  "new_since": "2026-12-07",
@@ -159,6 +159,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "30年利付国債（第92回）の第II非価格競争入札結果（令和8年12月8日入札）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+     "date": "2026-12-08",
+     "first_seen": "2026-12-08",
+     "is_new": true,
+     "summary": "財務省が国債市場特別参加者等に対し、令和8年12月8日に実施した30年利付国債（第92回）の第II非価格競争入札の結果を通知するものです。本入札により、表面利率年4.2％、発行価格103円68銭で548億円の募入が決定しました。発行日は令和8年12月9日、償還期限は令和38年9月20日となります。同日行われた価格競争入札の結果に基づき、追加の発行条件が確定しました。",
+     "summary_status": "ok"
+    },
     {
      "title": "30年利付国債（第92回）の入札結果（令和8年12月8日入札）",
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm",
@@ -688,15 +697,6 @@
      "first_seen": "2026-12-01",
      "is_new": false,
      "summary": "財務省が国債市場参加者等を対象に、2年利付国債（第491回）の第Ⅱ非価格競争入札結果を公表した文書。表面利率年1.8％、発行価格99円96銭1厘、募入決定額2,594億円で、令和8年12月1日に発行される。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
-     "date": "2026-11-30",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": "財務省が国債市場参加者等を対象に、令和8年11月30日に行われた第491回2年利付国債の入札結果を公表した文書である。価格競争、非競争、国債市場特別参加者・第Ⅰ非価格競争入札の応募額や募入決定額、発行価格（表面利率年1.8％、発行日令和8年12月1日）などが決定された。",
      "summary_status": "ok"
     }
    ]
@@ -1377,8 +1377,10 @@
    "seal": "消",
    "site": "https://www.caa.go.jp/policies/policy/consumer_partnerships/whisleblower_protection_system/",
    "method": "html",
-   "status": "ok",
-   "errors": [],
+   "status": "partial",
+   "errors": [
+    "https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 19, column 47"
+   ],
    "items": [
     {
      "title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令(案)」に関する御意見募集の結果を公表しました NEW",
@@ -1388,15 +1390,6 @@
      "is_new": false,
      "summary": "消費者庁関連の意見募集や結果公表の一覧ページであり、消費者契約法、特定商取引法、食品衛生法（残留基準等）、景表法などの各種政省令やガイドラインに関する過去の意見募集期間が記載されている。実務者は担当分野の意見募集情報を確認できる。",
      "summary_status": "ok"
-    },
-    {
-     "title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令(案)」に関する御意見募集の結果を公表しました。",
-     "url": "https://www.caa.go.jp/notice/entry/048322/",
-     "date": "2026-12-02",
-     "first_seen": "2026-12-03",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
     },
     {
      "title": "公益通報者保護法の逐条解説を公表しました。 NEW",
@@ -2981,6 +2974,8 @@
    ]
   }
  ],
- "errors": [],
+ "errors": [
+  "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 19, column 47"
+ ],
  "summary_model": ""
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 06:10",
+ "generated_at": "2026-12-09 12:54",
  "generated_date": "2026-12-09",
  "previous_generated_at": "2026-12-08 16:39",
  "new_since": "2026-12-08",
@@ -160,6 +160,60 @@
    "errors": [],
    "items": [
     {
+     "title": "国庫短期証券（第1424回）の入札結果",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "財務省は、国債市場特別参加者等に対し、令和8年12月9日に実施した国庫短期証券（第1424回）の入札結果を公表しました。価格競争入札では2兆3,163億9,000万円、非価格競争入札では6,836億円の募入が決定しました。募入平均価格は99円25銭6厘（利回り1.5032％）です。発行日は令和8年12月10日、償還期限は令和9年6月10日となります。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "関税・外国為替等審議会　関税分科会（令和8年11月6日開催）議事録",
+     "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "財務省の関税分科会（2024年11月6日開催）の議事録です。主な内容は令和7年度（2025年度）の関税改正に向けた検討事項の審議です。\n\n- **対象**: 輸出入・物流・製造関連の事業者\n- **主な変更点**:\n  - **沖縄特例**: 特定免税店制度を5年間、選択課税制度等を3年間延長。\n  - **個別品目**: 国内生産撤退に伴い、テレフタル酸の関税を無税化。\n  - **分類対応**: WCOの決定に基づき、たんぱく質系物質等の関税率を維持しつつ分類を細分化。\n- **時期**: 令和7年度（2025年4月）からの適用を予定。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国庫短期証券（第1426回）の発行予定額等",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "財務省は、第1426回国庫短期証券の発行予定額等を公表しました。対象は国債市場参加者等の実務担当者です。発行予定額は額面1兆7,000億円程度で、令和8年12月16日に入札、12月21日に発行、令和9年12月20日に償還される予定です。発行予定額を変更する場合は、入札日の前日に再度公表されます。本件は理財局国債業務課短期国債係が担当しています。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国庫短期証券（第1424回）の入札発行",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "財務省は入札参加者に対し、第1424回国庫短期証券の入札発行を通知しました。発行予定額は3兆円程度で、令和8年12月9日に申込を締め切り、同日に募入決定を行います。発行日は令和8年12月10日、償還期限は令和9年6月10日です。入札は価格競争入札（コンベンショナル方式）および国債市場特別参加者による非価格競争入札により実施されます。払込期日は令和8年12月10日です。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
+     "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "財務省は、国際局為替市場課の資金管理専門官（企画官級）1名を公募します。外貨準備運用のための海外市場分析や知見共有を担う任期付職員等としての採用です。応募には欧米の金融市場やマクロ経済分析、外貨運用に関する高度な専門知識と実務経験、指導経験が求められます。令和9年1月8日を応募期限とし、選考を経て同年4月以降に採用予定です。現職公務員や官民人事交流による応募も可能です。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国債金利情報(令和8年12月8日)",
+     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
+    {
      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))",
      "url": "https://www.mof.go.jp/public_relations/conference/my20261208.html",
      "date": "2026-12-08",
@@ -239,15 +293,6 @@
      "is_new": false,
      "summary": "財務省が入札参加者を対象に、第92回30年利付国債の価格競争入札等の実施を通知した文書。発行予定額は約6,000億円、表面利率は年4.2%、発行日は令和8年12月9日。申込締切は同年12月8日午前11時50分。",
      "summary_status": "ok"
-    },
-    {
-     "title": "国債金利情報(令和8年12月7日)",
-     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-     "date": "2026-12-08",
-     "first_seen": "2026-12-08",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
     },
     {
      "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
@@ -653,51 +698,6 @@
      "is_new": false,
      "summary": "日本銀行（財務大臣代理人）と韓国銀行が、令和8年12月1日に第三次二国間通貨スワップ契約を更新しました。本契約は、日韓両当局が自国通貨と米ドルを相互に交換可能とするもので、交換上限額は100億米ドルで据え置かれます。金融セーフティネットの強化により、両国間の金融協力の深化や、アジア域内および国際的な金融安定に貢献することを目的としています。",
      "summary_status": "ok"
-    },
-    {
-     "title": "30年利付国債（12月債）の発行予定額等（令和8年12月1日公表）",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
-     "date": "2026-12-01",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": "財務省は、令和8年12月1日に30年利付国債（12月債）の発行予定額等を公表しました。対象は国債市場特別参加者等の実務関係者です。発行予定額は額面6,000億円程度で、10月債（92回債）のリオープン発行となります。入札予定日は令和8年12月8日、発行予定日は12月9日です。入札結果に基づき、同日午後2時より第II非価格競争入札も実施される予定です。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "看護師の募集について（大臣官房会計課）",
-     "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261126181220.html",
-     "date": "2026-12-01",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": "財務省大臣官房会計課が、財務省診療所で勤務する常勤の看護師2名を募集する文書です。応募条件は、看護師の国家資格とPCによる事務処理能力を有し、日本国籍を持つこと等です。採用予定日は令和9年4月1日で、職務内容は健康管理や診療補助等です。希望者は履歴書や課題作文等の書類を令和9年1月5日（必着）までに郵送する必要があります。選考は書類審査と面接により行われます。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "政府調達情報",
-     "url": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm",
-     "date": "2026-12-01",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": "財務省による、物品調達やシステム開発等の政府調達に関する公示です。対象は入札検討事業者等で、令和8年4月から12月にかけての調達予定、資料・意見招請、一般競争入札、随意契約、落札者情報が掲載されています。主な案件は、予算編成支援システムや外債取引管理システムの構築・運用、国債広告の制作、事務用什器の購入などです。件名をクリックすることで調達ポータルサイトから詳細を確認できます。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "法人企業統計調査（令和8年7～9月期）の結果",
-     "url": "https://www.mof.go.jp/insideLink/20261130174018.html",
-     "date": "2026-12-01",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
-    },
-    {
-     "title": "法人企業統計調査「時系列データ」【政府統計の総合窓口（e-Stat）ホームページ】",
-     "url": "https://www.mof.go.jp/insideLink/20261130174057.html",
-     "date": "2026-12-01",
-     "first_seen": "2026-12-01",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
     }
    ]
   },
@@ -829,6 +829,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "マネーストック（11月）",
+     "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "日本銀行は2026年12月9日、金融機関や経済動向の担当者等に向け、2026年11月のマネーストック速報を公表した。11月のM2平均残高は前年比1.5％増、M3は0.7％増、広義流動性は3.9％増となった。また、2026年8月以降の計数について訂正が行われた。本統計は国内の通貨保有主体が保有する通貨量の残高や伸び率を示すもので、実務上の最新データとして更新された。",
+     "summary_status": "ok"
+    },
     {
      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
@@ -1359,15 +1368,6 @@
      "is_new": false,
      "summary": "日本銀行企画局が公表した、2026年10月の「マネタリーベースと日本銀行の取引」に関する実績統計データである。長期国債や日本銀行券発行高、日銀当座預金などの月末残高（ストック表）および月中増減額（フロー表）を掲載している。変更内容や開始時期の記載はない。",
      "summary_status": "ok"
-    },
-    {
-     "title": "日本銀行の対政府取引（10月）",
-     "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
-     "date": "2026-11-09",
-     "first_seen": "2026-11-09",
-     "is_new": false,
-     "summary": "日本銀行が公表した2026年10月の「日本銀行の対政府取引」に関する統計データである。政府短期証券（FB）、割引短期国債（TB）、国債整理基金や財政融資資金との間の長期国債売現先等のストック表およびフロー表を掲載している。",
-     "summary_status": "ok"
     }
    ]
   },
@@ -1379,7 +1379,7 @@
    "method": "html",
    "status": "partial",
    "errors": [
-    "https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 19, column 47"
+    "https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 28, column 47"
    ],
    "items": [
     {
@@ -2148,6 +2148,15 @@
    "errors": [],
    "items": [
     {
+     "title": "「選考採用（係長・課長補佐級）」を更新しました。",
+     "url": "https://www.ppc.go.jp/news/recruit/other?ref=tninf#senkou",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "個人情報保護委員会による、実務経験者を対象とした選考採用（係長・課長補佐級）と特定任期付職員（弁護士）の募集に関する案内です。選考採用は令和8年12月9日から24日まで応募を受け付け、令和9年1月1日以降に採用予定です。監視・監督、国際、広聴・相談、制度、総務の各部門で計5名程度を募集します。また、弁護士資格者向けの特定任期付職員は、業務別に令和8年4月、9月に募集が更新されています。",
+     "summary_status": "ok"
+    },
+    {
      "title": "期間業務職員の募集について掲載しました。",
      "url": "https://www.ppc.go.jp/news/recruit/term-contract?ref=tninf",
      "date": "2026-12-07",
@@ -2155,15 +2164,6 @@
      "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
-    },
-    {
-     "title": "「選考採用（係長・課長補佐級）」を更新しました。",
-     "url": "https://www.ppc.go.jp/news/recruit/other?ref=tninf#senkou",
-     "date": "2026-12-04",
-     "first_seen": "2026-12-04",
-     "is_new": false,
-     "summary": "個人情報保護委員会による、2026年度経験者採用試験（係長級（事務））の受験者等に向けた官庁訪問の案内です。府省合同A区分は2026年11月26日・30日、B区分は同年12月8日〜10日に実施されます。参加には事前予約と書類提出が必要で、A区分は11月20日から、B区分は12月4日から予約を受け付けます。また、弁護士資格を持つ特定任期付職員の募集要項もあわせて掲載されています。",
-     "summary_status": "ok"
     },
     {
      "title": "第378回個人情報保護委員会を開催しました。",
@@ -2357,6 +2357,15 @@
    "errors": [],
    "items": [
     {
+     "title": "１２月１０日から１６日は北朝鮮人権侵害問題啓発週間です。",
+     "url": "http://www.moj.go.jp/JINKEN/jinken103.html",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "法務省および政府拉致問題対策本部が国民に向けて、毎年１２月１０日から１６日の「北朝鮮人権侵害問題啓発週間」の実施と、関連行事の周知を行う文書である。主な関連行事として、政府主催の「拉致問題に関するシンポジウム」が令和８年１２月１２日１４時３０分から、赤坂インターシティコンファレンス及びYouTubeライブ配信で開催される。本文書による制度や実務上の新たな義務・変更事項はない。",
+     "summary_status": "ok"
+    },
+    {
      "title": "山下貴司法務大臣が令和８年１２月５日（土）、東京国際フォーラムで開催した「第６６回全国矯正展（全国刑務所作業製品展示即売会）」に参加しました。",
      "url": "https://www.moj.go.jp/hisho/kouhou/hisho06_01527.html",
      "date": "2026-12-08",
@@ -2465,15 +2474,6 @@
      "summary_status": "ok"
     },
     {
-     "title": "令和９年司法試験予備試験の実施について",
-     "url": "http://www.moj.go.jp/jinji/shihoushiken/jinji07_00321.html",
-     "date": "2026-11-27",
-     "first_seen": "2026-11-27",
-     "is_new": false,
-     "summary": "法務省の司法試験委員会が、令和9年司法試験予備試験の受験者や関係者に向けて公表した文書です。令和9年に実施される予備試験の日程や実施方法（予定）、試験中の途中退出に関する決定事項が示されています。具体的な日程や詳細な実施方法は添付のPDFに記載されており、現時点では実施に向けた基本方針が決定された段階です。実務上は、今後の試験スケジュールの策定や運営体制の検討に影響します。",
-     "summary_status": "ok"
-    },
-    {
      "title": "日本女子大学において法教育の講義を実施しました！！",
      "url": "http://www.moj.go.jp/housei/shihouseido/housei10_00132.html",
      "date": "2016-06-28",
@@ -2491,6 +2491,24 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "令和８年度地域雇用活性化推進事業経験交流会を開催しました。",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77744.html",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "地域雇用活性化推進事業を実施中または応募検討中の地域を対象に、理解促進や効果的な取組展開を目的として、2026年11月19日に経験交流会が開催されたことを知らせる文書です。新城市と霧島市の事例発表動画や、各地域の取組事例（リーフレット・チラシ等）が公開されています。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "第217回労働政策審議会労働条件分科会（資料）",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77889.html",
+     "date": "2026-12-09",
+     "first_seen": "2026-12-09",
+     "is_new": true,
+     "summary": "厚生労働省が令和8年12月9日に開催した、労働政策審議会労働条件分科会の資料です。実務担当者に関わる主な検討事項は、勤務間インターバル制度、「つながらない権利」の在り方、労働時間の把握、法定休日・連続勤務規制といった労働時間法制の具体的課題です。現時点では制度改正の確定事項ではなく、今後の法整備に向けた論点の提示と検討が行われています。対象は全ての事業者および労働者に関連する内容です。",
+     "summary_status": "ok"
+    },
     {
      "title": "第６回　医療関係職種の安定的な養成・確保に関する検討会：資料",
      "url": "https://www.mhlw.go.jp/stf/newpage_77937.html",
@@ -3012,30 +3030,12 @@
      "is_new": false,
      "summary": "厚生労働省が、ボックス型エックス線装置を使用する事業者や放射線業務従事者等を対象に、安全教育用動画、スライド資料、注意喚起ポスター、フリー素材などの参考資料を提供している。雇入れ時等の安全教育や放射線安全管理に活用できる。",
      "summary_status": "ok"
-    },
-    {
-     "title": "第14回自殺総合対策の推進に関する有識者会議を開催します",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77779.html",
-     "date": "2026-12-02",
-     "first_seen": "2026-12-03",
-     "is_new": false,
-     "summary": "厚生労働省は、令和8年12月7日16時から「第14回自殺総合対策の推進に関する有識者会議」をオンライン開催します。自殺対策に関わる実務者等を対象に、",
-     "summary_status": "ok"
-    },
-    {
-     "title": "第９回医療扶助・健康管理支援等に関する検討会の開催について（報道発表）",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77755.html",
-     "date": "2026-12-02",
-     "first_seen": "2026-12-03",
-     "is_new": false,
-     "summary": "厚生労働省社会・援護局保護課保護事業室は、報道関係者を対象に「第９回医療扶助・健康管理支援等に関する検討会」を開催する。日時は令和８年12月９日16時から18時まで、場所はAP虎ノ門。議事は令和８年時点取りまとめ（案）と医療扶助の適正化について。一般の会場傍聴は不可でYouTubeライブ配信を実施する。報道関係者の傍聴申込期限は同年12月８日12時必着。",
-     "summary_status": "ok"
     }
    ]
   }
  ],
  "errors": [
-  "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 19, column 47"
+  "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 28, column 47"
  ],
- "summary_model": "gemini-3.6-flash"
+ "summary_model": ""
 }

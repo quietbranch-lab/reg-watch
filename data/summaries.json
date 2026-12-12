@@ -16642,5 +16642,21 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-11"
+},
+"https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html|2026-12-12": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-12"
+},
+"https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html|2026-12-12": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-12"
+},
+"https://www.mhlw.go.jp/stf/newpage_78018.html|2026-12-12": {
+"summary": "厚生労働省は、国際的なワクチン開発・製造を担う国際基金「CEPI」に対し、2027年から2031年までの5年間で最大約410.8億円を新たに拠出すると表明しました。これにより、日本の研究機関や製薬企業への投資促進、案件選定へのSCARDAの参画等を進め、国内のワクチン開発・製造を一層促します。報道関係者等に向け、国際社会のワクチン開発への積極的な貢献と国内体制の強化を周知するものです。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-12"
 }
 }

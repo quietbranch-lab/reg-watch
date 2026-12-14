@@ -16776,5 +16776,16 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-14"
+},
+"https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html|2026-12-14": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-14"
+},
+"http://www.moj.go.jp/hisho/kouhou/hisho08_01200.html|2026-12-14": {
+"summary": "法務省は、成年後見・遺言制度を見直す改正民法等の施行日を令和9年6月11日とする政令を閣議決定しました。自筆証書遺言の押印任意化や録音・録画による遺言等が導入されます。また、不動産所有者の住所等変更を登記官が職権で行う「スマート変更登記」につき、登録者への意思確認通知を令和8年12月14日以降に順次送付します。あわせて、令和8年版の再犯防止推進白書および犯罪白書が公表されました。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-14"
 }
 }

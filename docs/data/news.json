@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15 23:59",
- "generated_date": "2026-12-15",
- "previous_generated_at": "2026-12-14 18:58",
- "new_since": "2026-12-14",
+ "generated_at": "2026-12-16 01:00",
+ "generated_date": "2026-12-16",
+ "previous_generated_at": "2026-12-15 23:59",
+ "new_since": "2026-12-15",
  "agencies": [
   {
    "id": "fsa",
@@ -18,7 +18,7 @@
      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は令和８年度金融庁政策評価実施計画を策定し公表した。計画に沿って政策評価を実施し結果を公表する予定である。また、評価対象とする施策、測定指標及び評価の方法について意見を募集する。意見提出期限は令和９年１月19日17時必着で、メールにより金融庁総合政策課へ提出する。",
      "summary_status": "ok"
     },
@@ -27,7 +27,7 @@
      "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は、AIG損害保険、アメリカンホーム医療・損害保険、AIGジャパン・ホールディングスの3社による合併を保険業法に基づき認可した。新会社の商号はAIG損害保険株式会社となり、合併予定日は令和9年1月1日である。（119字）",
      "summary_status": "ok"
     },
@@ -36,7 +36,7 @@
      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は令和8年12月15日、金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」による報告のとりまとめを公表した。本報告は今後、金融審議会総会・金融分科会において報告される予定である。",
      "summary_status": "ok"
     },
@@ -45,7 +45,7 @@
      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁の金融審議会「保険制度ワーキング・グループ」が、保険制度に関する報告書をとりまとめ、令和8年12月15日に公表しました。この文書は保険業界や関連実務者を対象に、今後の制度改正の方向性を示すものです。報告書の内容は今後、金融審議会総会・金融分科会へ報告される予定です。具体的な制度変更の内容や施行時期の詳細は、添付の報告書および概要に記載されています。",
      "summary_status": "ok"
     },
@@ -54,7 +54,7 @@
      "url": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は、銀行等の金融機関に対し、バーゼル銀行監督委員会による流動性リスク管理原則の改訂案を公表しました。改訂の目的は、短期間の甚大な流動性ショックへの対応や、中央銀行の流動性ファシリティの役割・準備態勢の明確化、資産の資金化能力の強調等です。本件は2026年12月8日に公表された市中協議文書であり、これに対する英文でのコメントを2027年3月8日まで募集しています。",
      "summary_status": "ok"
     },
@@ -63,7 +63,7 @@
      "url": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は、金融安定理事会（FSB）が公表した国債市場におけるノンバンク（NBFI）のレバレッジ取引戦略に関する市中協議文書を案内しています。本文書は、NBFIの脆弱性を特定・監視するための共通の分析枠組みを支えるモニタリング指標を提案するものです。実務者等の関係者は、本提案に対するコメントを令和9年2月19日まで提出可能です。NBFIのデータ課題や金融安定監視に携わる担当者が対象となります。",
      "summary_status": "ok"
     },
@@ -72,7 +72,7 @@
      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁が令和8年12月15日に公表した、地域銀行の令和8年9月期決算の集計結果に関する文書です。各行が発表した計数等を金融庁が取りまとめたもので、地域銀行の経営状況や決算の概要が示されています。実務者は、地域金融機関の最新の業績動向や業界全体の統計データを確認・把握するために活用できます。詳細は添付のPDFに記載されています。",
      "summary_status": "ok"
     },
@@ -81,7 +81,7 @@
      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁が、主要行等の令和8年9月期決算について各行が発表した計数等を集計し、その概要を公表したものです。対象は主要行等で、令和8年12月15日に公表されました。内容は、当該期間における各行の決算状況を金融庁が取りまとめた結果となっています。実務者は、主要行の経営動向や財務状況の集計データを確認することができます。",
      "summary_status": "ok"
     },
@@ -90,7 +90,7 @@
      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は、特定信託受益権等を取り扱う事業者を対象に、犯収法施行規則の改正案を公表し意見募集を開始しました。令和8年の法改正でトラベルルールの対象に特定信託受益権等が追加されたことに伴い、通知事項等の規定を整備するものです。施行期日はパブリックコメント終了後、所要の手続を経て公布・施行される予定です。意見提出の締め切りは令和9年1月22日12時までとなっています。",
      "summary_status": "ok"
     },
@@ -99,7 +99,7 @@
      "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁が、令和8年12月21日に開催する金融審議会「ディスクロージャーワーキング・グループ（第8回）」の案内です。主な内容はヒアリングと討議で、一般傍聴席は設けずYouTubeでのライブ配信が行われます。議事録は後日ウェブサイトで公表予定です。企業開示制度に関わる実務者や関係者が対象となります。配信の転載や目的外利用、改変は禁止されています。",
      "summary_status": "ok"
     },
@@ -108,7 +108,7 @@
      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁の金融審議会ディスクロージャーワーキング・グループ（第7回）の議事録です。\n\n- **対象**: 上場企業等の情報開示実務担当者および経営層\n- **内容**: 有価証券報告書を含む開示制度の見直し。経団連等が、重複開示による実務負荷（開示地獄）の解消、重要情報の重点化、デジタル化による情報インフラへの転換、既存項目の棚卸し（1-in, 1-out）を提案。\n- **時期**: 令和8年11月18日開催。今後、制度再構築に向けた議論が継続されます。",
      "summary_status": "ok"
     },
@@ -117,7 +117,7 @@
      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融庁は、財務省九州財務局等との共催で、家族向け金融経済教育イベントを令和9年1月23日にイオンモール宮崎で開催します。吉本興業の芸人らが出演し、ステージショーや「うんこお金ドリル」を用いたミニ講義等を通じて、お金や金融の知識を楽しく学ぶ機会を提供します。入場は無料で、一部プログラムには当日配布の整理券が必要です。宮崎県内での啓発活動や地域連携を担当する実務者に関連する通知です。",
      "summary_status": "ok"
     },
@@ -164,7 +164,7 @@
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215a.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "財務省は、令和8年12月15日に実施した第467回流動性供給入札において追加発行した国債の銘柄と発行額を公表しました。対象は10年債（第365、371、382、383回）、20年債（第142回ほか計11銘柄）、30年債（第19回ほか計6銘柄）です。各銘柄の額面ベースでの発行額が決定し、市場への供給が行われました。国債の流動性維持を目的とした実務者向けの通知です。",
      "summary_status": "ok"
     },
@@ -173,7 +173,7 @@
      "url": "https://www.mof.go.jp/insideLink/20261214115329.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -182,7 +182,7 @@
      "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "令和8年12月15日、財務省、外務省、経産省、JBIC、NEXIおよび米国商務省は、日米政府の戦略的投資イニシアティブに関する協議委員会の会合をオンラインで開催しました。両国は発表済みプロジェクトの進展や今後の案件組成について協議し、引き続き緊密に連携することを確認しました。日米間の戦略的投資プロジェクトに携わる実務担当者に関係する、進捗確認および今後の連携方針に関する文書です。",
      "summary_status": "ok"
     },
@@ -191,7 +191,7 @@
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "財務省が国債の入札参加者に対し、令和8年12月16日発行の第467回流動性供給入札の結果を公表した文書。応募額1兆6,403億円に対し、募入決定額4,990億円、募入平均利回格差+0.003％などで募入を決定した。（191文字）",
      "summary_status": "ok"
     },
@@ -200,7 +200,7 @@
      "url": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "製造たばこの小売定価の認可および変更認可に関する各日付のPDF文書一覧が掲載されており、令和7年1月8日から令和8年12月14日までの認可情報が提供されている。",
      "summary_status": "ok"
     },
@@ -209,7 +209,7 @@
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261215.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "財務省が国債市場参加者等に対し、第468回流動性供給入札の実施を通知する文書です。令和8年12月22日に入札、翌23日に発行を予定しています。対象は20年（第163-197回）、30年（第28-91回）、40年（第1-18回）の利付国庫債券で、発行予定額は額面2,500億円程度です。当該銘柄の取引や保有に関わる実務者は、入札予定額や対象範囲の確認が必要です。",
      "summary_status": "ok"
     },
@@ -218,7 +218,7 @@
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "財務省が入札参加者を対象に、第467回流動性供給入札の実施を通知した文書。発行予定総額は額面で約5,000億円、発行対象は10年・20年・30年利付国債の一部銘柄。申込締切は令和8年12月15日午前11時50分で、発行日は同年12月16日。",
      "summary_status": "ok"
     },
@@ -227,7 +227,7 @@
      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -236,7 +236,7 @@
      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "財務省が国債市場特別参加者に向けて公表した令和8年12月14日開催の会合議事要点。令和9年度の国債発行計画（超長期債や短期国債等）に関する意見交換や、令和9年1-3月期の物価連動債・流動性供給入札の発行額等に関する当局案と参加者の意見が記載されている。",
      "summary_status": "ok"
     },
@@ -245,7 +245,7 @@
      "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261215145626.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -825,7 +825,7 @@
      "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "金融安定理事会（FSB）が、国債市場におけるノンバンク（NBFI）のレバレッジ取引戦略を監視するための共通指標を提案した市中協議文書です。NBFIの脆弱性を特定・モニタリングする分析枠組みの構築を目的としています。実務者等の関係者は、本提案に対するコメントを2027年2月19日までにFSB事務局へ提出することが求められています。2026年12月14日に公表されました。",
      "summary_status": "ok"
     },
@@ -834,7 +834,7 @@
      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "日本銀行は、バーゼル銀行監督委員会が公表した流動性リスク管理原則の改訂案に関する市中協議文書を公表しました。対象は銀行等の金融機関です。改訂案では、短期間の甚大な流動性ショックへの対応や、中央銀行の流動性ファシリティの役割・準備態勢の明確化、資産の資金化能力の強調などが盛り込まれています。本案へのコメントは2027年3月8日まで受け付けられており、今後の規制変更に影響する可能性があります。",
      "summary_status": "ok"
     },
@@ -843,7 +843,7 @@
      "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -1684,7 +1684,7 @@
      "url": "https://www.youtube.com/watch?v=-ZikWiALSec",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -1693,7 +1693,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_hokkaido_chosyahomon.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会北海道事務所が、北海学園大学法学部の岡本直貴ゼミ所属学生を対象に、庁舎訪問学習を実施する件に関する文書である。令和8年12月21日16時30分から17時30分まで、同事務所において、事務所内見学、業務説明、若手職員との座談会を行う。制度やルールの変更に関する文書ではない。",
      "summary_status": "ok"
     },
@@ -1702,7 +1702,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_kinki_soumu.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は、令和8年12月21日に甲南大学法学部の学生を対象とした「独占禁止法教室」を開催します。同委員会の近畿中国四国事務所長が講師を務め、独占禁止法の意義や役割、委員会の活動について講義を行います。本教室は授業中のカメラ撮影や傍聴取材が可能であり、希望する報道関係者等は12月18日正午までに同事務所総務課へ連絡する必要があります。将来の経済活動における法遵守の啓発を目的としています。",
      "summary_status": "ok"
     },
@@ -1711,7 +1711,7 @@
      "url": "https://youtu.be/Xb1S2rzZzFQ?si=tWmUMLpUarugJf-V",
      "date": "2026-12-11",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -1720,7 +1720,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_tokyointerior.html",
      "date": "2026-12-11",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は2026年12月11日、東京インテリア家具に対し中小受託取引適正化法に基づき勧告した。同社は家具等の製造委託先24名に対し、2026年2月から6月にかけて、支払期日までに現金化が困難な電子記録債権で代金を支払い、支払遅延の禁止規定に違反した。同社は既に遅延利息を含む不利益額を全額支払済みだが、今後は取締役会決議を経て、60日以内の期日までに金銭等で支払うよう改善が求められた。",
      "summary_status": "ok"
     },
@@ -1729,7 +1729,7 @@
      "url": "https://www.jftc.go.jp/dk/digital/globalforum2027",
      "date": "2026-12-11",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は、関係事業者等を対象に「第３回デジタル競争グローバルフォーラム」を開催する。スマホソフトウェア競争促進法の全面施行に伴う国際連携やデジタル市場規制に関する議論を行う。日時：令和９年１月29日10時～16時。会場：イイノホール＆カンファレンスセンターおよびライブ配信。参加費：無料。",
      "summary_status": "ok"
     },
@@ -1738,7 +1738,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_hokkaido_hokuseigakuen.html",
      "date": "2026-12-11",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会が北星学園大学の経済学部学生を対象に、職員を講師として「独占禁止法教室」を開催するという文書。日時は令和8年12月18日10時35分から12時15分まで、場所は同大学A館603教室。テーマは公正取引委員会関係法令の概要。",
      "summary_status": "ok"
     },
@@ -1747,7 +1747,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_kinki_toriteki.html",
      "date": "2026-12-10",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は令和8年12月10日、掃除用具等のレンタル等を行う株式会社湖光に対し、下請代金等から「事務手数料」の名目で一定率を減じていた行為が下請法及び取適法（代金の減額の禁止）に違反するとして勧告を行った。同社に対し、今後代金を減じないことの取締役会決議確認等を求めている。（違反期間は令和6年6月から令和8年1月まで）",
      "summary_status": "ok"
     },
@@ -1756,7 +1756,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_okinawa_minimini.html",
      "date": "2026-12-10",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会と内閣府沖縄総合事務局が、うるま市商工会役員等を対象に、業務説明及び意見交換を行う有識者との懇談会を令和8年12月17日にうるま市で開催する。取材希望者は同月15日までに連絡が必要である。",
      "summary_status": "ok"
     },
@@ -1765,7 +1765,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_waseda_univ.html",
      "date": "2026-12-10",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会が早稲田大学大学院の学生を対象に「独占禁止法教室」を開催する件に関する報道発表。令和8年12月16日に、早稲田大学本部キャンパスで公正取引委員会職員が独占禁止法やデジタル市場への対応について講義を行う。授業中のカメラ撮影・傍聴取材の希望者は12月15日正午までに連絡が必要。",
      "summary_status": "ok"
     },
@@ -1774,7 +1774,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_chugoku_kyositsu_hamada.html",
      "date": "2026-12-10",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会中国支所が、浜田市立金城中学校の第3学年を対象に「中学生向け独占禁止法教室」を開催する。実施日は令和8年12月18日。市場経済の仕組みを学ぶシミュレーションゲームや模擬立入検査等を行う。授業中のカメラ撮影や傍聴取材は、同年12月17日17時までに同支所へ連絡が必要。",
      "summary_status": "ok"
     },
@@ -1783,7 +1783,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_chugoku_kyositsu_hirokei.html",
      "date": "2026-12-10",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会が広島経済大学の経済学部3・4年生を対象に、令和8年12月16日に「独占禁止法教室」を開催する旨の周知文書です。競争政策や独占禁止法等に関する事例の解説が行われます。授業中のカメラ撮影・傍聴取材の希望者は前日15日16時までに連絡が必要です。実務上の制度変更等はありません。",
      "summary_status": "ok"
     },
@@ -1792,7 +1792,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_nn.html",
      "date": "2026-12-09",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は、日本精工とNTNによる共同株式移転に関し、独占禁止法に基づき両社に追加の報告等を求め第２次審査を開始した。また、本件統合が競争に与える影響について、第三者からの意見書を受け付けることとした。提出期限は令和9年1月15日18:00必着。",
      "summary_status": "ok"
     },
@@ -1801,7 +1801,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_kouhyou.html",
      "date": "2026-12-09",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会は、企業結合を計画する事業者を対象として、「企業結合審査に関する独占禁止法の運用指針」を令和8年12月9日に改定した。寄せられた意見を踏まえ、改定案を一部変更して公表・適用したものである。",
      "summary_status": "ok"
     },
@@ -1810,7 +1810,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_waseda_univ.html",
      "date": "2026-12-09",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会が早稲田大学法学部3・4年生を対象に開催する「独占禁止法教室」に関する文書。令和8年12月15日に、映画・アニメ分野の制作取引の対応や組織強化について職員が講義を行う。実務上の規制変更や手続の変更はない。",
      "summary_status": "ok"
     },
@@ -1819,7 +1819,7 @@
      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261208_okinawa_kyoshitsu.html",
      "date": "2026-12-08",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "公正取引委員会と内閣府沖縄総合事務局が、沖縄県立八重山高等学校の3年生を対象に「高校生向け独占禁止法教室」を開催する。日時は令和8年12月15日と16日。市場における競争の必要性についての講義や模擬立入検査等を行う。報道関係者向けに授業の撮影・傍聴取材の受付（12月11日締切）について案内している。",
      "summary_status": "ok"
     },
@@ -2127,7 +2127,7 @@
      "url": "https://www.ppc.go.jp/personalinfo/preparation/optout/publication_2021/?ref=tninf",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "本文を取得できませんでした",
      "summary_status": "ok"
     },
@@ -2336,7 +2336,7 @@
      "url": "https://www.moj.go.jp/hisho/kouhou/hisho06_01531.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "法務省が、第６回東京イミグレーション・フォーラムに山下法務大臣が出席したことを伝えるフォトニュースであり、制度の変更や実務上の新たな手続き等の記載はない。",
      "summary_status": "ok"
     },
@@ -2471,7 +2471,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_77944.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省、文部科学省、経済産業省が、学校や産業界等の関係者を対象に「令和８年度キャリア教育推進連携シンポジウム」を令和９年１月26日に開催する。内容は表彰式、講演、事例発表等で、当日の会場参加は被表彰団体のみだが、後日YouTubeで動画配信される。",
      "summary_status": "ok"
     },
@@ -2480,7 +2480,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_77843.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が報道関係者および一般を対象に、第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会をWeb開催する旨の通知。日時は令和8年12月18日16時30分から18時30分まで。議題は骨髄バンクドナー確保の現状と課題、造血幹細胞移植普及推進月間の取組等。当日はYouTubeでライブ配信され、会場での傍聴は不可。",
      "summary_status": "ok"
     },
@@ -2489,7 +2489,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_78079.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "本資料は、生活保護行政の担当者や関係者に向けた、生活保護基準の見直しに関する審議会資料です。主な内容は、次期基準改定に向けた報告書案の検討と、飲食料品に係る消費税率引下げへの対応についてです。生活扶助相当額の算出方法や検証結果の反映、消費税軽減税率の影響を考慮した基準額の設定方針が示されています。具体的な施行時期は明記されていませんが、次期基準改定に向けた最終的な取りまとめ段階の文書です。",
      "summary_status": "ok"
     },
@@ -2498,7 +2498,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_78038.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が開催する第225回社会保障審議会医療保険部会の案内文書。医療保険制度に関わる実務者等を対象に、令和8年12月17日に開催される。主な議題は、医療保険制度における出産に対する支援の強化、高齢者医療制度、医療保険制度改革について。会議の様子はYouTubeでライブ配信される。なお、この文書に具体的な制度変更の内容は記載されていない。",
      "summary_status": "ok"
     },
@@ -2507,7 +2507,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_78025.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が報道関係者および一般を対象に、「第39回 労働政策審議会勤労者生活分科会」の開催を案内する文書。議題は「勤労者財産形成促進制度の見直しについて」。開催日時は令和8年12月22日13:00～15:00。傍聴希望者は令和8年12月21日12時までに電子メールで申し込む必要がある。本会議はペーパーレスで開催され、資料は事前にホームページに掲載される。",
      "summary_status": "ok"
     },
@@ -2516,7 +2516,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_77903.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省は、介護関係者等を対象に「第280回社会保障審議会介護給付費分科会」を令和8年12月16日14時よりWeb会議で開催する。議題は「令和９年度介護報酬改定に向けて 審議報告のとりまとめに向けて①」。会議の様子はYouTubeでライブ配信され、会場の傍聴はない。資料は同日10時までにホームページに掲載予定。",
      "summary_status": "ok"
     },
@@ -2525,7 +2525,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_76114.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省労働基準局は、労働基準法における「労働者」に関する研究会の傍聴希望者向けに、第7回会議の開催を告知する文書である。令和8年12月24日に国際動向や労働基準法における「労働者」を議題として開催され、傍聴希望者は12月22日17時までに申し込む必要がある。",
      "summary_status": "ok"
     },
@@ -2534,7 +2534,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_78077.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "医政局が実施する「医療用医薬品の流通改善に関する懇談会」第43回会合の開催を知らせる文書。対象は医薬品流通の関係者や報道関係者等。薬価差の偏在是正に向けた対応や一社流通等を議題として、令和8年12月22日に開催される。傍聴希望者は12月18日18時までにメールで申し込む必要がある。会議資料は事前にホームページに掲載される。",
      "summary_status": "ok"
     },
@@ -2543,7 +2543,7 @@
      "url": "https://www.mhlw.go.jp/stf/shingi/other-isei_127251.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "医療用医薬品の流通の改善に関する懇談会の開催状況や議事録、資料等を掲載するページ。医政局が実施する検討会等として、流通改善の課題、ガイドライン改訂、一社流通、薬価差の偏在是正などについて議論が行われている。変更内容や時期は記載されていない。",
      "summary_status": "ok"
     },
@@ -2552,7 +2552,7 @@
      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/nenkin01.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が、年金特別会計の各勘定（基礎年金、国民年金、厚生年金、健康、子ども・子育て支援、業務など）における平成19年度から近年に至るまでの予算および決算情報を公開している文書である。新規の制度変更や新たな義務が生じるものではなく、過去の予算・決算データの閲覧を目的とする。",
      "summary_status": "ok"
     },
@@ -2561,7 +2561,7 @@
      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/roudou01.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省所管の労働保険特別会計に関する情報開示ページ。労働保険特別会計（労災勘定、雇用勘定、徴収勘定）の設置目的や事務内容のほか、平成19年度から令和8年度までの予算、平成19年度から令和7年度までの決算、平成20年度から令和6年度までの特別会計財務書類を掲載している。",
      "summary_status": "ok"
     },
@@ -2570,7 +2570,7 @@
      "url": "https://www.mhlw.go.jp/wp/yosan/kessan/gaiyo_r07.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "令和７年度における一般会計及び特別会計の予算及び決算の計数について公表する文書である。厚生労働本省、検疫所、国立ハンセン病療養所、都道府県労働局などの一般会計の歳入・歳出や、労働保険特別会計および年金特別会計の勘定ごとの歳入予算額、収納済歳入額、歳出予算現額、支出済歳出額、翌年度繰越額、不用額などの実績値が記載されている。",
      "summary_status": "ok"
     },
@@ -2579,7 +2579,7 @@
      "url": "https://www.mhlw.go.jp/wp/yosan/kessan/kaiji/r07.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が、一般会計や各特別会計における令和７年度の債権に係る情報開示資料（PDFおよび付表）を公表したものである。厚生労働省主管の一般会計、労働保険特別会計（労災・雇用・徴収勘定）、年金特別会計（基礎年金・国民年金・厚生年金・健康・業務勘定）の各債権情報が掲載されている。",
      "summary_status": "ok"
     },
@@ -2588,7 +2588,7 @@
      "url": "https://www.mhlw.go.jp/stf/shingi2/0000198131_00059.html",
      "date": "2026-12-15",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生年金保険及び国民年金・基礎年金制度の担当者等を対象とした、社会保障審議会年金数理部会の資料である。令和7年度の財政状況に関する資料などが掲載されており、資料2の一部訂正が行われている。開催日時は令和8年12月15日。（171字）",
      "summary_status": "ok"
     },
@@ -2597,7 +2597,7 @@
      "url": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が報道関係者や一般を対象に、第７回健康・医療・介護情報利活用検討会医療等情報の二次利用に関するワーキンググループの開催を案内する文書。医療等情報の二次利用や次世代医療基盤法における加工困難な医療等情報の利活用などを議題とし、令和８年12月18日に開催される。",
      "summary_status": "ok"
     },
@@ -2606,7 +2606,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_78055.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "報道関係者を対象に、上野厚生労働大臣による閣議後記者会見が令和8年12月15日9時10分頃から省内会見室で実施される旨を知らせる文書。参加には基準があり、希望者は厚生労働記者会への問い合わせが必要となる。変更点や開始日以外の詳細な制度変更などは記載されていない。",
      "summary_status": "ok"
     },
@@ -2615,7 +2615,7 @@
      "url": "https://www.mhlw.go.jp/stf/newpage_77991.html",
      "date": "2026-12-14",
      "first_seen": "2026-12-15",
-     "is_new": true,
+     "is_new": false,
      "summary": "厚生労働省が、障害を有しながら活躍する方や自立支援・社会参加促進に寄与した方計48名を決定し、第76回障害者自立更生等厚生労働大臣表彰を実施する文書。表彰式典は令和8年12月21日10:45から東京會舘で開催される。同日午後に天皇陛下への拝謁（皇后陛下の体調次第で両陛下での拝謁）を予定している。",
      "summary_status": "ok"
     },

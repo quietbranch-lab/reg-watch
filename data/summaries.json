@@ -17396,5 +17396,17 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-15"
+},
+"https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215sokusekimen.html|2026-12-15": {
+"summary": "公正取引委員会が令和8年12月15日に公表した報告書。即席麺市場での警告（日清食品）と確約計画認定（一蘭）の事後検証を行い、いずれ",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-16"
+},
+"https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215_shikoku_onedaykoutori.html|2026-12-15": {
+"summary": "公正取引委員会四国支所が発注機関の職員や事業者等に向けて発表した、高知市での「一日公正取引委員会」開催のお知らせ。独占禁止法等の普及啓発等のため、令和9年1月29日に「ちより街テラス」で開催される。内容は発注機関職員対象の入札談合等関与行為防止法研修会、取適法等説明会・フリーランス法説明会、相談コーナーである。相談コーナーを除き、事前連絡の上でカメラ撮影や傍聴取材ができる。",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-16"
 }
 }

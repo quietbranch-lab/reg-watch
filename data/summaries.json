@@ -17596,5 +17596,16 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-16"
+},
+"https://www.ppc.go.jp/news/press/2026/261216_houdou?ref=tninf|2026-12-16": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-16"
+},
+"https://www.ppc.go.jp/aboutus/minutes/2026/20261216?ref=tninf|2026-12-16": {
+"summary": "個人情報取扱事業者や行政機関等に対し、2026年12月16日開催の委員会内容を通知するものです。主な内容は、改正個人情報保護法等の政令・規則案（不適正利用防止等）の検討、漏えい報告規則改正案やガイドライン改正案（通則編・事業者編・行政機関等編）のパブリックコメント結果、独自利用事務の届出、特定企業への行政対応等です。実務者は、今後の規制内容やガイドラインの修正方針を確認する必要があります。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-16"
 }
 }

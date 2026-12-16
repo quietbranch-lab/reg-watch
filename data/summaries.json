@@ -17619,5 +17619,23 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-16"
+},
+"https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html|2026-12-16": {
+"summary": "公正取引委員会が令和8年12月16日、三菱重工業に対し改正前の下請法に基づき行った勧告についての文書。同社は下請事業者36名に対し、発注を行わない治具等の保管費用を負担させず無償保管させた違反（令和7年3月1日〜令和8年9月28日）が認められた。勧告では取締役会決議による確認や社内周知等が求められている。なお、同社は対象となる不利益額の全額（1億8246万4630円）を既に支払っている。",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-17"
+},
+"https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_234dokkinkon.sample.html|2026-12-16": {
+"summary": "公正取引委員会が令和8年12月16日に公表した、令和8年11月12日開催の第234回独占禁止懇話会の議事概要です。本懇話会では「企業結合審査に関する独占禁止法の運用指針」の改定案、同委員会の主な広報・広聴活動と課題、国際的な連携・協力に関する最近の状況が議題とされ、事務総局の説明に対して会員から出された意見や質問の大要がまとめられています。",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-17"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-igyoukeieisenmonkanorsyusa_00002.html|2026-12-17": {
+"summary": "1(120)年(121)3(122)月(123)3(124)1(125)日(126)で(12",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-17"
 }
 }

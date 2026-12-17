@@ -17637,5 +17637,27 @@
 "status": "ok",
 "model": "gemini-3.6-flash",
 "at": "2026-12-17"
+},
+"https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv|2026-12-17": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-17"
+},
+"https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf|2026-12-17": {
+"summary": "財務省が公表した、指定報告機関（銀行や証券会社等）による令和8年12月6日から12月12日までの対外・対内証券売買契約状況に関する統計です。居住者による対外証券投資は、株式・中長期債ともに買い越しとなりました。一方、非居住者による対内証券投資は、中長期債は11週連続の買い越しですが、株式および短期債は売り越しとなっています。投資家や金融機関の実務者が市場動向を把握するための週次報告です。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-17"
+},
+"https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf|2026-12-17": {
+"summary": "財務省が令和8年12月17日に公表した、令和8年10月末時点のオフショア勘定残高に関する統計文書である。資産及び負債の総残高、外貨建、円貨建、対非居住者別の金額並びに前月比伸率の実績値を示している。制度の変更や新たな義務付けに関する記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-17"
+},
+"http://www.boj.or.jp/statistics/sj/sj.htm|2026-12-17": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-17"
 }
 }

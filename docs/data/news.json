@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 06:10",
+ "generated_at": "2026-12-17 09:35",
  "generated_date": "2026-12-17",
  "previous_generated_at": "2026-12-16 18:49",
  "new_since": "2026-12-16",
@@ -160,6 +160,33 @@
    "errors": [],
    "items": [
     {
+     "title": "国債金利情報(令和8年12月16日)",
+     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+     "date": "2026-12-17",
+     "first_seen": "2026-12-17",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
+    {
+     "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+     "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+     "date": "2026-12-17",
+     "first_seen": "2026-12-17",
+     "is_new": true,
+     "summary": "財務省が公表した、指定報告機関（銀行や証券会社等）による令和8年12月6日から12月12日までの対外・対内証券売買契約状況に関する統計です。居住者による対外証券投資は、株式・中長期債ともに買い越しとなりました。一方、非居住者による対内証券投資は、中長期債は11週連続の買い越しですが、株式および短期債は売り越しとなっています。投資家や金融機関の実務者が市場動向を把握するための週次報告です。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "オフショア勘定残高",
+     "url": "https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf",
+     "date": "2026-12-17",
+     "first_seen": "2026-12-17",
+     "is_new": true,
+     "summary": "財務省が令和8年12月17日に公表した、令和8年10月末時点のオフショア勘定残高に関する統計文書である。資産及び負債の総残高、外貨建、円貨建、対非居住者別の金額並びに前月比伸率の実績値を示している。制度の変更や新たな義務付けに関する記載はない。",
+     "summary_status": "ok"
+    },
+    {
      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
      "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
      "date": "2026-12-16",
@@ -207,15 +234,6 @@
     {
      "title": "企画競争情報",
      "url": "https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm",
-     "date": "2026-12-16",
-     "first_seen": "2026-12-16",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
-    },
-    {
-     "title": "国債金利情報(令和8年12月15日)",
-     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
      "date": "2026-12-16",
      "first_seen": "2026-12-16",
      "is_new": false,
@@ -493,15 +511,6 @@
      "summary_status": "unavailable"
     },
     {
-     "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
-     "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
-     "date": "2026-12-10",
-     "first_seen": "2026-12-10",
-     "is_new": false,
-     "summary": "財務省が令和8年12月10日に公表した、指定報告機関（銀行や証券会社等）を対象とする統計報告です。令和8年11月29日から12月5日までの対外・対内証券売買契約等の状況がまとめられています。対外投資では株式・投資ファンド持分が2週連続の買い越し、中長期債が2週連続の売り越しとなりました。対内投資では中長期債が10週連続の買い越し、短期債が3週連続の売り越しとなる等の変化を報告しています。",
-     "summary_status": "ok"
-    },
-    {
      "title": "国庫短期証券（第1424回）の入札結果",
      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
      "date": "2026-12-09",
@@ -689,15 +698,6 @@
      "is_new": false,
      "summary": "財務省は、令和8年11月27日に開催した第101回国債投資家懇談会の議事要旨を公表しました。主な内容は、令和9年度国債発行計画の策定に向けた検討状況です。12月募集分から「個人向け国債プラス」を導入し販売対象を拡大することや、物価連動債への主幹事方式の部分的導入、令和9年1-3月期の変動利付国債の発行見送りが示されました。当局は市場の需給や投資家意見を踏まえ、12月までに計画を策定します。",
      "summary_status": "ok"
-    },
-    {
-     "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
-     "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
-     "date": "2026-12-04",
-     "first_seen": "2026-12-04",
-     "is_new": false,
-     "summary": "財務省が公表した、令和8年度第2・四半期における国庫の状況に関する報告書です。財政資金の対民間収支は33兆9,526億円の受取超過となり、前年同期比で受取超過額が約10.4兆円増加しました。特に外国為替資金特別会計の受取超過が大幅に増加しています。本文書は、国庫金の収支実績を報告するものであり、制度変更等を伴うものではありません。対象期間は令和8年7月から9月までの実績です。",
-     "summary_status": "ok"
     }
    ]
   },
@@ -820,6 +820,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "資金循環統計（速報）（2026年第3四半期）",
+     "url": "http://www.boj.or.jp/statistics/sj/sj.htm",
+     "date": "2026-12-17",
+     "first_seen": "2026-12-17",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
     {
      "title": "業態別の日銀当座預金残高（11月）",
      "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
@@ -1349,15 +1358,6 @@
      "first_seen": "2026-11-17",
      "is_new": false,
      "summary": "バーゼル銀行監督委員会は、銀行及び監督当局向けに、銀行勘定の金利リスク（IRRBB）管理に関する追加ガイダンス案を2026年11月9日に公表しました。急激な金利上昇等の課題を踏まえ、モデルリスク管理や有価証券の含み損益の取扱い、基準の改訂等を提案し、2016年策定基準の実効性向上を図る内容です。本案へのコメント期限は2027年2月9日までとなっており、実務上の管理態勢の見直しが示唆されています。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "展望レポートのハイライト （2026年10月）",
-     "url": "http://www.boj.or.jp/mopo/outlook/highlight/ten202610.htm",
-     "date": "2026-11-16",
-     "first_seen": "2026-11-17",
-     "is_new": false,
-     "summary": "日本銀行が2026年10月に公表した、経済・物価情勢の展望に関する文書です。日本経済は緩やかな成長を続け、基調的な物価上昇率は2％の目標と概ね整合的に推移すると予測しています。これを受け、日銀は経済・物価・金融情勢に応じて引き続き政策金利を引き上げ、金融緩和の度合いを調整していく方針を示しました。中東情勢やAI需要、為替変動による物価上振れリスクを注視しつつ、金融政策を運営するとしています。",
      "summary_status": "ok"
     }
    ]
@@ -3053,5 +3053,5 @@
   }
  ],
  "errors": [],
- "summary_model": "gemini-3.6-flash"
+ "summary_model": ""
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 06:10",
+ "generated_at": "2026-12-18 07:26",
  "generated_date": "2026-12-18",
  "previous_generated_at": "2026-12-17 11:19",
  "new_since": "2026-12-17",
@@ -3044,5 +3044,5 @@
   }
  ],
  "errors": [],
- "summary_model": "gemini-3.6-flash"
+ "summary_model": ""
 }

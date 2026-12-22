@@ -18497,5 +18497,10 @@
 "status": "ok",
 "model": "gemini-3.5-flash-lite",
 "at": "2026-12-22"
+},
+"https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv|2026-12-22": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-22"
 }
 }

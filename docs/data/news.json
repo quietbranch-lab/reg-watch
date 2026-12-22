@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 06:10",
+ "generated_at": "2026-12-22 09:58",
  "generated_date": "2026-12-22",
  "previous_generated_at": "2026-12-21 10:13",
  "new_since": "2026-12-21",
@@ -160,6 +160,15 @@
    "errors": [],
    "items": [
     {
+     "title": "国債金利情報(令和8年12月21日)",
+     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+     "date": "2026-12-22",
+     "first_seen": "2026-12-22",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
+    {
      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
      "url": "https://www.mof.go.jp/public_relations/conference/my20261218.html",
      "date": "2026-12-21",
@@ -230,15 +239,6 @@
      "is_new": false,
      "summary": "財務省は、弁護士資格を有する実務家を対象に、国際局調査課（投資企画審査室）の任期付職員（課長補佐）1名を募集します。職務は対内直接投資審査制度の企画立案や外為法のリーガルチェック、外国当局との連携等です。採用予定日は令和9年4月以降で、任期は原則2年間です。応募には英語力と専門的知見が必要で、令和9年1月18日までに履歴書や2,000字程度の作文等の提出が必要です。",
      "summary_status": "ok"
-    },
-    {
-     "title": "国債金利情報(令和8年12月18日)",
-     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-     "date": "2026-12-21",
-     "first_seen": "2026-12-21",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
     },
     {
      "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
@@ -3035,5 +3035,5 @@
   }
  ],
  "errors": [],
- "summary_model": "gemini-3.6-flash"
+ "summary_model": ""
 }

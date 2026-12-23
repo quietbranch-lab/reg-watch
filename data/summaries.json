@@ -18784,5 +18784,33 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-23"
+},
+"https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv|2026-12-23": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-23"
+},
+"http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf|2026-12-23": {
+"summary": "日本銀行が2026年10月開催の金融政策決定会合の内容を公表した議事要旨です。主な変更点は、保有するETFの売却ペースの引き上げです。市場への影響が限定的であるとの判断から、2027年1月より年間の売却枠を従来の3,300億円から8,600億円程度（簿価ベース）に拡大します。なお、金融市場調節方針については、無担保コールレートを1.25％程度で推移させる現状の維持を決定しました。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-23"
+},
+"http://www.boj.or.jp/statistics/bis/ibs/index.htm|2026-12-23": {
+"summary": "日本銀行が、金融機関等の実務者や統計利用者に対し、2026年9月末時点の「BIS国際資金取引統計」および「国際与信統計」の日本分集計結果を公表するものです。2026年12月23日に最新の四半期計数や要旨、為替調整済前期差データが掲載されました。あわせて、同日付で過去の集計結果に対する訂正も公表されています。利用者は同行サイトの時系列統計データ検索等から詳細な計数の確認が可能です。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-23"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-nenkinkyoku01.html|2026-12-23": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-23"
+},
+"https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html|2026-12-23": {
+"summary": "厚生労働省が2026年12月23日に公表した、同年10月分の毎月勤労統計調査（全国・地方調査）の結果確報です。主な内容は、月間現金給与額、実労働時間、常用雇用、労働異動率などの統計データです。賃金や労働時間、パートタイム労働者比率等の各種指数や時系列データ、主要国の実質賃金などが更新されました。実務担当者は、最新の賃金水準や労働状況の確報値を確認し、自社の給与設定や雇用管理の参考資料として活用できます。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-23"
 }
 }

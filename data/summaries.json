@@ -19172,5 +19172,54 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-24"
+},
+"https://www.mof.go.jp/insideLink/20261223154513.html|2026-12-24": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-24"
+},
+"https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm|2026-12-24": {
+"summary": "財務省は入札参加者に対し、第492回2年利付国債の入札実施を通知しました。表面利率は年1.9％、発行予定額は2兆8,000億円程度です。令和8年12月24日午前11時50分に申込を締め切り、同日中に入札結果に基づき募入決定を通知します。発行日および払込期日は令和9年1月4日で、償還期限は令和11年1月1日です。価格競争入札や非競争入札等の方式により実施されます。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-24"
+},
+"http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm|2026-12-24": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-24"
+},
+"https://www.caa.go.jp/notice/entry/048610/|2026-12-24": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-24"
+},
+"https://www.caa.go.jp/notice/entry/048609/|2026-12-24": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-24"
+},
+"https://www.caa.go.jp/notice/entry/048608/|2026-12-24": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-24"
+},
+"http://www.moj.go.jp/hogo1/soumu/hogo_hogo21.html|2026-12-24": {
+"summary": "法務省保護局が、無期刑受刑者の仮釈放の運用状況等に関する情報を令和6年12月に更新しました。本文書は、制度の透明性向上を目的に、過去10年間の執行状況や仮釈放審理の状況を公開するものです。実務上は、刑執行開始から30年経過時や、前回の審理終結から10年経過時の義務的な審理開始、複数委員による面接や被害者等への意見照会を必要的に行う慎重な審理体制の運用状況が示されています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-24"
+},
+"https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-syakai_engokyoku01-boueijimu.html|2026-12-24": {
+"summary": "厚生労働省が、戦没者遺骨鑑定センター分室（防衛医科大学校）で勤務する非常勤職員1名を募集する文書です。主な業務は、遺骨収集事業に伴う調達・出張事務、分析データの管理、遺骨の整理等です。PC操作が可能で、事業に理解のある方が対象です。任用期間は令和9年4月1日から令和10年3月31日まで。応募は履歴書等の郵送が必要で、令和9年1月13日必着です。書類選考後、面接により選考されます。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-24"
+},
+"https://www.mhlw.go.jp/stf/newpage_78064.html|2026-12-14": {
+"summary": "厚生労働省の医政局および社会・援護局が、精神医療に関わる自治体や医療関係者等に向けて開催した検討会の資料です。精神医療に関する地域医療構想の策定に向け、第3回での意見や、精神病床の現状、今後の方向性について議論されています。具体的な制度変更の時期は明記されていませんが、将来的な地域医療計画の改定や精神医療提供体制の再編に向けた検討過程が示されています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-24"
 }
 }

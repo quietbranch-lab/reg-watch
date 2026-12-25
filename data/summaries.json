@@ -19465,5 +19465,164 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html|2026-12-25": {
+"summary": "財務大臣による、防衛財源の確保策や消費税・支援金法案等に関する記者会見の概要です。\n\n- **対象者**: 全国民および事業者\n- **主な内容**: \n  - **防衛財源**: 2031年度に必要な追加財源の5分の4を歳出改革等で、残り5分の1を法人増税を含む税制措置で確保する方針。来年末に向けて詳細を検討。\n  - **支援金制度**: 2029年度からの本格導入に向け、所得に応じたきめ細かな負担・給付設計や、単身世帯・子育て世帯への配慮を検討。\n- **時期**: 防衛財源の検討は来年末、支援金の本格導入は2029年度から。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html|2026-12-25": {
+"summary": "令和8年12月17日のG7財務大臣・中銀総裁会議を受け、片山財務大臣が記者団に概要を説明した文書です。日本はウクライナに対し、世界銀行への信用補完を通じた35億ドルの追加支援を来年実施すると表明しました。会議では世界経済のリスクや重要鉱物のサプライチェーン、サイバー攻撃への対処等が議論されました。為替については日米間のコミットメントに変更はなく、引き続き各国が結束して諸課題に対応する方針です。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html|2026-12-25": {
+"summary": "財務省関連業務の担当者を対象に、令和８年12月18日の片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要を伝える文書である。来年度の税制改正における与党大綱の決定見込みと税制見直しの方向性（中小企業・賃上げ関連、家事支援・ベビーシッター税制の創設、交際費課税の見直し、事業承継税制の延長など）や、楽天証券の顧客情報漏洩事案に関する金融庁の対応方針について述べられている。施行時期等の新たな変更事項の記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/about/sonota/shougai_joukyou.html|2026-12-25": {
+"summary": "金融庁が令和8年12月25日に公表した、同庁における障害者である職員の任免状況（令和8年6月1日現在）に関する文書です。障害者の雇用の促進等に関する法律に基づき、自庁の任免状況を報告するものです。主な内容は、令和8年6月1日時点での金融庁における障害者職員の任用および免職の状況についてであり、PDF形式で詳細が公開されています。問い合わせ先は金融庁秘書課となっています。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/recruit/r8/ginnsyou-14/ginnsyou-14.html|2026-12-25": {
+"summary": "金融庁が求職者を対象に、期間業務職員（主任金融サービス相談員・金融サービス相談員）を募集する文書である。金融行政や金融サービスに関する利用者からの質問・相談対応等の業務を行う非常勤の国家公務員を採用するもので、応募締切は令和9年1月22日、雇用期間は令和9年4月1日から令和10年3月31日まで。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/conference/danwa/20261201-2.html|2026-12-25": {
+"summary": "金融機関や投資家、事業法人等を対象に、令和８年12月１日に開催された「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の基調講演資料。デフレ脱却や賃上げ等の日本経済の変化、政府が推進する成長投資を促進するための金融戦略について述べられている。制度の変更や具体的な施行時期等を示す文書ではない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/common/about/kaikaku/monitoring/index.html|2026-12-24": {
+"summary": "金融庁・財務局の職員（地域金融機関のモニタリング担当者）を対象に、モニタリングの考え方や着眼点を整理した研修資料「モニタリング実務上の考え方と視点（本編・別冊）」が公表されました。これにより、各金融機関のビジネスモデルやリスク特性に応じたモニタリングの実践方法が示されます。適用時期等の変更についての記載はありません。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html|2026-12-24": {
+"summary": "金融庁は令和8年12月24日、保険会社を対象とした「保険会社向けの総合的な監督指針」の一部改正を公表し、同日より適用を開始しました。損害保険業の構造的課題に関する報告書を踏まえ、企業内代理店規制の再構築、独占禁止法遵守態勢の構築、企業向け損害保険商品のモニタリング高度化等に向けた改正を行うものです。併せて、本案に寄せられた532件のパブリックコメントに対する考え方も公表されました。",
+"status": "ok",
+"model": "gemini-3-flash-preview",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/insideLink/20261224131234.html|2026-12-25": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html|2026-12-25": {
+"summary": "財務省が公表した、令和９年度財務省所管一般会計予算概算の決定に関する文書。概算総額は40兆6,740億円で前年度比7兆624億円の増加となり、国債費や経済協力費、中小企業対策費、行政経費などの内訳が示されている。時期に関する具体的な適用開始日等の記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html|2026-12-25": {
+"summary": "財務省が令和8年12月25日に公表した、財務省所管一般会計補正予算（第2号）の概算に関する文書。追加額7兆846億円、修正減少額1兆2,214億円の予算案について、防衛力強化資金への繰入や中東情勢等対応予備費などの主な項目と内訳を示している。時期や変更の対象となる具体的な実務手続きについては記載されていない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm|2026-12-25": {
+"summary": "政府調達への参入を検討する事業者を対象に、財務省における調達予定、意見招請、入札公告、随意契約、落札者等に関する各種情報の公示日や件名の一覧を調達ポータルサイトへのリンクとともに提供する文書である。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm|2026-12-25": {
+"summary": "物品・役務に関する入札公告および落札結果情報の掲載ページであり、調達件名、入札公告日、契約締結日（落札決定日）等の案件一覧が提供されている。具体的な変更内容や特定の実施時期に関する記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html|2026-12-25": {
+"summary": "財務省は個人向け国債の購入者等に対し、「個人向け国債プラス」の新しい商品ラインナップ及び商品性を公表した。国内投資家層の拡大を図るため、新しい商品やその商品性が設定されるものだが、具体的な変更内容や開始時期の詳細は提示されていない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html|2026-12-25": {
+"summary": "財務省が国債関係者や金融機関等を対象に、令和９年度の国債発行計画等を策定し公表した文書。令和９年度の国債発行予定額や市中発行額、政府保証債発行予定額等の詳細が示されている。発出日は令和８年12月25日。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/policy/filp/plan/fy2027/20261225.html|2026-12-25": {
+"summary": "財務省が、令和９年度財政投融資計画（総額20兆7,898億円）を令和８年12月25日に閣議提出したことを知らせる文書。計画には財政融資、産業投資、政府保証が含まれており、別添資料として計画のポイントや三表が公表されている。実務者向けに具体的な制度変更や適用時期の記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261224.html|2026-12-25": {
+"summary": "財務省が財政制度等審議会財政投融資分科会の委員等を対象に公表した文書。令和9年度の財政投融資計画、財政融資資金運用計画、融通条件等に関する議案および関係資料が示されており、令和9年度の財政投融資事業や資金計画等に関わる担当者が対象となる。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/yotaku20261225.html|2026-12-25": {
+"summary": "財政融資資金の預託を行っている機関等を対象に、令和9年1月1日以降に適用される預託の約定期間に応じた利率を定める文書。令和9年1月1日以降適用される。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/kashi20261225.html|2026-12-25": {
+"summary": "財務省が公表した、地方公共団体などの資金借入者に対し、令和9年1月1日以降に貸し付ける財政融資資金の貸付金利（年利）に関する文書。貸付期間や据置期間に応じた新しい適用利率が定められており、令和9年1月1日から変更される。（123字）",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/faq/index.htm|2026-12-25": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-25"
+},
+"https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv|2026-12-25": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-25"
+},
+"https://www.caa.go.jp/policies/policy/consumer_partnerships/whisleblower_protection_system/overview/subject/assets/consumer_partnerships_cms205_261225_01.pdf|2026-12-25": {
+"summary": "公益通報者保護法の通報対象となる法律の一覧表であり、令和8年12月25日時点における513本の法律名が五十音順で掲載されている。実務者は、自社の業務に関連する法律が含まれているかを確認できる。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.ppc.go.jp/enforcement/cooperation/international_conference/globalcbpr_workshop202612?ref=tninf|2026-12-25": {
+"summary": "個人データの取扱いや国際的なデータ移転に関わる民間企業、認証機関、政府関係者等を対象に、グローバルCBPRシステムの意義や参加拡大に向けた課題、他の認証制度との相互運用性等を議論するワークショップが2026年12月15日から17日まで東京で開催されたことを知らせる文書である。制度やルールの具体的な変更点に関する記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"http://www.moj.go.jp/housei/toukei/toukei_ichiran_index.html|2026-12-25": {
+"summary": "法務省の統計ページであり、訟務事件、登記、検察、矯正、少年矯正、保護、人権侵犯事件などの各種統計表一覧が掲載されている。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mhlw.go.jp/stf/newpage_78322.html|2026-12-25": {
+"summary": "厚生労働省職員および関係者を対象に、令和９年度における同省の機構・定員の査定結果の概要を取りまとめた文書。査定結果の概要が変更・公表され、詳細は別添のPDFファイルに記載されている。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html|2026-12-25": {
+"summary": "厚生労働省所管の業務に関わる者に対し、令和９年度厚生労働省所管予算案の概要、主要事項、主要施策集、財政投融資資金計画等案の概要を公表するものである。具体的な制度変更の内容や開始時期についての記載はない。",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
+},
+"https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html|2026-12-25": {
+"summary": "本文を取得できませんでした",
+"status": "ok",
+"model": "gemini-3.5-flash-lite",
+"at": "2026-12-25"
 }
 }

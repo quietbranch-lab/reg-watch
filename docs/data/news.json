@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 09:01",
+ "generated_at": "2026-12-28 11:06",
  "generated_date": "2026-12-28",
  "previous_generated_at": "2026-12-27 10:27",
  "new_since": "2026-12-25",
@@ -160,6 +160,96 @@
    "errors": [],
    "items": [
     {
+     "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省は、金融機関等の入札参加者に対し、交付税及び譲与税配付金特別会計の借入金入札を令和9年1月6日に実施します。借入予定額は1兆2,000億円程度で、借入日は1月15日、償還期限は同年7月16日です。入札方法は借入利率競争入札及び非競争入札で、申込受付は1月6日の午前10時20分から11時30分まで行われます。国庫の資金繰りにより予定額が変更される場合は事前に公表されます。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省が国債市場特別参加者等に向けて公表した、30年利付国債（1月債）の発行予定通知です。令和9年1月7日に入札、1月8日に発行を予定しており、発行予定額は額面6,000億円程度です。入札当日の午後2時からは、国債市場特別参加者を対象とした第II非価格競争入札も実施されます。償還予定日は令和38年12月20日です。実務者は入札・発行スケジュールと発行規模を確認する必要があります。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省が国債市場関係者等に対し、令和9年1月5日入札予定の「10年利付国債（1月債）」の発行予定額等を公表したものです。発行予定額は額面2兆6,000億円程度で、発行予定日は令和9年1月6日、償還予定日は令和18年12月20日です。入札当日午後2時からは、国債市場特別参加者を対象とした第II非価格競争入札も実施される予定です。本件は令和8年12月28日に公表されました。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国庫短期証券（第1430回）の発行予定額等",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省が国債市場参加者等に向け、第1430回国庫短期証券の発行予定額等を公表した文書です。令和9年1月8日に入札、1月12日に発行、4月12日に償還を予定しています。発行予定額は額面で3兆1,000億円程度ですが、変更される場合は入札前日に再度公表されます。本件は理財局国債業務課が担当しており、市場動向や資金調達計画に関わる実務者に向けた通知です。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国庫短期証券（第1429回）の発行予定額等",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省は、第1429回国庫短期証券の発行予定額等を公表しました。対象は市場参加者等の実務担当者です。発行予定額は額面3兆円程度で、入札予定日は令和9年1月7日、発行予定日は1月12日、償還予定日は7月12日です。発行予定額を変更する場合は、入札日の前日に再度公表されます。本件は理財局国債業務課短期国債係が担当しています。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国庫短期証券（第1428回）の発行予定額等",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228a.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省が国債市場参加者等に向け、第1428回国庫短期証券の発行予定を公表した文書です。令和9年1月5日に入札、1月6日に発行、4月5日に償還を予定しています。発行予定額は額面で3兆1,000億円程度です。発行予定額を変更する場合は、入札日の前日に再度公表されます。実務担当者は、年明けの入札・発行スケジュールと発行規模を確認し、資金調達や運用計画への影響を判断する必要があります。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "政府調達情報",
+     "url": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省の調達案件に関心のある事業者向けに、政府調達情報（入札公告、意見招請、落札公示等）を一覧化した文書です。令和8年12月28日には、法人企業統計調査等ネットワークシステムの非互換対応業務や庁舎清掃、コールセンター運営など、ITシステム・役務・物品購入に関する多数の一般競争入札が新たに公示されました。また、国債広告の企画制作等の意見招請も行われており、随時各案件の入札や資料提供が開始されます。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国債の償還予定額（令和9年1月分）",
+     "url": "https://www.mof.go.jp/insideLink/20261222150850.html",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
+    {
+     "title": "入札、落札結果情報（物品・役務）",
+     "url": "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "財務省による、物品の購入や役務の提供に関する入札公告および落札結果の情報です。対象は、システム開発・運用、庁舎清掃、調査業務、広報誌制作、什器購入など多岐にわたる調達案件の入札を検討する事業者です。令和8年4月から12月にかけて順次公告や契約締結が行われており、政府調達案件も含まれます。各案件の詳細は、調達ポータルサイトや公共調達の適正化に係る情報の公表ページで確認できます。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "国債金利情報(令和8年12月25日)",
+     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": null,
+     "summary_status": "unavailable"
+    },
+    {
      "title": "財務局 LANにおける不審なアクセスに関する調査の実施について",
      "url": "https://www.mof.go.jp/insideLink/20261225.html",
      "date": "2026-12-25",
@@ -202,24 +292,6 @@
      "first_seen": "2026-12-25",
      "is_new": false,
      "summary": "財務省が令和8年12月25日に公表した、財務省所管一般会計補正予算（第2号）の概算に関する文書。追加額7兆846億円、修正減少額1兆2,214億円の予算案について、防衛力強化資金への繰入や中東情勢等対応予備費などの主な項目と内訳を示している。時期や変更の対象となる具体的な実務手続きについては記載されていない。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "政府調達情報",
-     "url": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm",
-     "date": "2026-12-25",
-     "first_seen": "2026-12-25",
-     "is_new": false,
-     "summary": "政府調達への参入を検討する事業者を対象に、財務省における調達予定、意見招請、入札公告、随意契約、落札者等に関する各種情報の公示日や件名の一覧を調達ポータルサイトへのリンクとともに提供する文書である。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "入札、落札結果情報（物品・役務）",
-     "url": "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm",
-     "date": "2026-12-25",
-     "first_seen": "2026-12-25",
-     "is_new": false,
-     "summary": "物品・役務に関する入札公告および落札結果情報の掲載ページであり、調達件名、入札公告日、契約締結日（落札決定日）等の案件一覧が提供されている。具体的な変更内容や特定の実施時期に関する記載はない。",
      "summary_status": "ok"
     },
     {
@@ -306,15 +378,6 @@
     {
      "title": "財務省FAQ",
      "url": "https://www.mof.go.jp/faq/index.htm",
-     "date": "2026-12-25",
-     "first_seen": "2026-12-25",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
-    },
-    {
-     "title": "国債金利情報(令和8年12月24日)",
-     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
      "date": "2026-12-25",
      "first_seen": "2026-12-25",
      "is_new": false,
@@ -634,69 +697,6 @@
      "first_seen": "2026-12-19",
      "is_new": false,
      "summary": "関税・外国為替等審議会が財務大臣に対し、令和9年度の関税率および関税制度の改正について行った答申です。令和7年5月の諮問を受け、令和8年12月18日付で提出されました。内容は、令和9年度における関税率の変更や制度改正を別紙の通り行うことが適当であるとするものです。具体的な改正項目や対象品目は別紙および別表に記載されています。実務者は、令和9年度からの税率変更等の詳細を確認する必要があります。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "関税・外国為替等審議会　関税分科会（令和8年12月17日開催）配付資料",
-     "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-19",
-     "is_new": false,
-     "summary": "財務省が関税分科会の委員等に対し、令和9年度の関税改正等について示した資料です。主な内容は、とん税・特別とん税の見直し、関税の少額免税制度の見直しに係る論点、外国人旅行者向け免税制度のリファンド方式移行後の状況、および令和9年度の関税率・制度改正の答申案です。少額輸入貨物の簡易税率表も含まれます。令和8年12月17日開催の審議に基づき、令和9年度からの制度変更に向けた検討状況を公表しています。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "国庫歳入歳出状況（令和8年度　令和8年10月分）",
-     "url": "https://www.mof.go.jp/insideLink/20261211143623.html",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-19",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
-    },
-    {
-     "title": "PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ",
-     "url": "https://www.mof.go.jp/public_relations/202612181445.html",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-19",
-     "is_new": false,
-     "summary": "国税庁ホームページ等の利用者に対し、プログラミング言語「PHP」の深刻な脆弱性への対応を知らせる文書です。脆弱性対策のため、令和8年12月17日午後10時30分頃から国税庁、e-Tax、路線価、公売、審判所、税大の各ホームページが一時停止されました。緊急点検と修正プログラムの適用が完了し、翌18日午前5時30分頃に運用を再開しています。なお、電子入札システムは運用を停止しています。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令",
-     "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-18",
-     "is_new": false,
-     "summary": "飲食料品を扱う事業者等に対し、令和9年度及び10年度の2年間にわたり、飲食料品に係る消費税率を臨時的に引き下げることを定めた政省令です。令和8年法律第102号に基づき、税率引下げの具体的な運用や関連規定を整備するものです。令和8年に公布された政令第391号および総務省・財務省令第5号により、対象期間中の消費税負担の軽減措置が実施されます。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
-     "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-18",
-     "is_new": false,
-     "summary": "財務省関税局と欧州委員会は、令和8年12月15日に第10回日EU税関協力合同委員会を、前日にEU税関改革セミナーを開催しました。欧州とビジネスを行う民間事業者や税関当局関係者に対し、EU税関データハブやEU税関庁の創設、少額貨物に係る関税制度の見直しなど、通関・物流実務に影響を及ぼし得るEU税関改革の主要内容を紹介しました。越境ECへの対応や先端技術活用など、今後の協力推進を確認しています。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
-     "date": "2026-12-17",
-     "first_seen": "2026-12-18",
-     "is_new": false,
-     "summary": null,
-     "summary_status": "unavailable"
-    },
-    {
-     "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
-     "date": "2026-12-17",
-     "first_seen": "2026-12-18",
-     "is_new": false,
-     "summary": "財務省が国債市場特別参加者等に対し、令和8年12月17日に実施した20年利付国債（第198回）の入札結果を知らせる文書です。表面利率年3.8％、発行日令和8年12月18日、償還期限令和28年9月20日とし、価格競争入札（募入決定額5,317億円、平均価格103円42銭）等の結果が決定しました。同結果に基づき本日午後2時より国債市場特別参加者を対象とする第Ⅱ非価格競争入札を実施します。",
      "summary_status": "ok"
     }
    ]
@@ -1379,7 +1379,7 @@
    "method": "html",
    "status": "partial",
    "errors": [
-    "https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 82, column 42"
+    "https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 109, column 42"
    ],
    "items": [
     {
@@ -2105,6 +2105,24 @@
    "errors": [],
    "items": [
     {
+     "title": "「外国における個人情報の保護に関する制度等の調査」の調査結果を掲載しました。",
+     "url": "https://www.ppc.go.jp/news/surveillance?ref=tninf",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "個人情報保護委員会が公表した、外国の個人情報保護制度、生体データ利用、中小規模事業者の安全管理措置、オプトアウト届出事業者などに関する各種調査報告書や動向調査の資料一覧ページである。各報告書は公式見解を示すものではない。",
+     "summary_status": "ok"
+    },
+    {
+     "title": "「諸外国・地域の法制度」ページを更新しました。",
+     "url": "https://www.ppc.go.jp/enforcement/infoprovision/laws?ref=tninf",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "個人情報保護委員会が、海外展開や越境データ移転を行う事業者等に向け、諸外国・地域の法制度情報を更新した。令和8年12月に更新されたのは、アメリカ（連邦、イリノイ・カリフォルニア・テキサス・ニューヨークの各州）、インド、ベトナムの法制度や関係法令の仮日本語訳等である。EUやアジア、中東、アフリカ等、多数の国・地域の情報が掲載されており、実務上の参考資料として活用できる。",
+     "summary_status": "ok"
+    },
+    {
      "title": "グローバルCBPRフォーラムワークショップを開催しました。",
      "url": "https://www.ppc.go.jp/enforcement/cooperation/international_conference/globalcbpr_workshop202612?ref=tninf",
      "date": "2026-12-25",
@@ -2147,24 +2165,6 @@
      "first_seen": "2026-12-23",
      "is_new": false,
      "summary": "本ページは、個人情報保護委員会の委員長や委員等による国際活動（出張、海外機関との会談、国際会議への出席、協力覚書の締結など）の履歴・実施結果を公表する広報情報です。活動ごとに日時（令和7年9月〜令和8年7月など）、場所、用務内容、担当部署（国際室）が一覧で更新されています。特定の制度変更や民間事業者等への規制・ルール変更を伝える文書ではありません。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "手塚委員長が、EDPB主催「第３回十分性認定国データ保護当局会議」に出席しました。",
-     "url": "https://www.ppc.go.jp/enforcement/cooperation/20261117_edpb?ref=tninf",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-19",
-     "is_new": false,
-     "summary": "個人情報保護委員会の手塚委員長が、2026年11月17日にベルギーで開催されたEDPB主催の「第3回十分性認定国データ保護当局会議」に出席しました。会議にはEU各国や十分性認定を受けた16の国・地域の当局等が参加し、2026年の活動の振り返りや2027年の優先項目等について議論が行われました。欧州とのデータ移転に関わる実務において、今後の活動方針や優先項目を把握するための情報となります。",
-     "summary_status": "ok"
-    },
-    {
-     "title": "手塚委員長が、欧州委員会主催「第２回安全なデータ流通に関するハイレベル・ラウンドテーブル」に出席しました。",
-     "url": "https://www.ppc.go.jp/enforcement/cooperation/20261117_eu?ref=tninf",
-     "date": "2026-12-18",
-     "first_seen": "2026-12-19",
-     "is_new": false,
-     "summary": "個人情報保護委員会の手塚委員長が、2026年11月17日にベルギーで開催された欧州委員会主催の「第2回安全なデータ流通に関するハイレベル・ラウンドテーブル」に出席しました。欧州委員会や十分性認定を受けた16の国・地域の代表らが、信頼性のある自由なデータ流通（DFFT）の促進や安全なデータ流通に関する地域協力について議論を行いました。制度改正等の具体的な変更点については記載されていません。",
      "summary_status": "ok"
     },
     {
@@ -2457,6 +2457,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "薬剤師免許の申請手続き等について",
+     "url": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
+     "date": "2026-12-28",
+     "first_seen": "2026-12-28",
+     "is_new": true,
+     "summary": "薬剤師免許の新規登録や初期設定を行う方等を対象に、令和8年10月26日よりマイナポータルを用いたオンライン申請が可能となります。申請によりデジタル資格者証の表示が可能になるほか、システムの連携に伴い全手続きで取り扱い可能な文字水準がJIS第四水準以下に変更されます。",
+     "summary_status": "ok"
+    },
     {
      "title": "採用情報（期間業務職員（保険局）募集情報）",
      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html",
@@ -2987,21 +2996,12 @@
      "is_new": false,
      "summary": "厚生労働省が公表した、2025年（令和7年）における全国の社会福祉施設や障害福祉サービス事業所等の状況に関する調査結果の概要です。施設数、定員、在所者数、職種別の従事者数、および事業所の利用状況などの統計データがまとめられています。実務者は、自組織が属する分野の施設数や従事者数の推移、利用率などの最新動向を把握し、施策の検討や現状分析に活用できます。詳細はPDF資料に掲載されています。",
      "summary_status": "ok"
-    },
-    {
-     "title": "労災保険料の算定に用いる労災保険率等の改定を行います",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77913.html",
-     "date": "2026-12-23",
-     "first_seen": "2026-12-24",
-     "is_new": false,
-     "summary": "厚生労働省は、事業主が支払う労災保険料の算定に用いる労災保険率等を改定します。主な内容は、全54業種中28業種の引き下げを含む業種別労災保険率の改定、一人親方等の第2種特別加入保険料率の改定、建設事業の労務費率の改定です。業種平均の労災保険率は4.4/1000から4.0/1000に引き下げられます。改正省令は令和9年4月1日に施行予定です。",
-     "summary_status": "ok"
     }
    ]
   }
  ],
  "errors": [
-  "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 82, column 42"
+  "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 109, column 42"
  ],
  "summary_model": ""
 }

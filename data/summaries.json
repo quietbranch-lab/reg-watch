@@ -20327,5 +20327,16 @@
 "status": "ok",
 "model": "gemini-3-flash-preview",
 "at": "2026-12-30"
+},
+"https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html|2026-12-30": {
+"summary": null,
+"status": "unavailable",
+"at": "2026-12-31"
+},
+"http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf|2026-12-30": {
+"summary": "本資料は、実務者や関心のある方向けに、日本銀行決済機構局が公表した「決済動向（2026年11月）」の統計データをまとめた公表文書です。\n\n日銀当座預金決済、国債振決口座振替決済、全銀システム、外為円決済、民間証券・デリバティブ清算機関、電子マネー、デビットカードなどの各種決済システムにおける2026年11月までの取引件数・金額等の実績計数や推移が掲載されています。既存制度の変更等を示すものではありません。",
+"status": "ok",
+"model": "gemini-3.6-flash",
+"at": "2026-12-31"
 }
 }

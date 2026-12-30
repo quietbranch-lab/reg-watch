@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 06:10",
+ "generated_at": "2026-12-31 08:58",
  "generated_date": "2026-12-31",
  "previous_generated_at": "2026-12-30 11:39",
  "new_since": "2026-12-30",
@@ -2985,5 +2985,5 @@
  "errors": [
   "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 118, column 42"
  ],
- "summary_model": "gemini-3.6-flash"
+ "summary_model": ""
 }

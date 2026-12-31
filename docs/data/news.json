@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31 11:35",
- "generated_date": "2026-12-31",
- "previous_generated_at": "2026-12-30 11:39",
- "new_since": "2026-12-30",
+ "generated_at": "2027-01-01 06:10",
+ "generated_date": "2027-01-01",
+ "previous_generated_at": "2026-12-31 11:35",
+ "new_since": "2026-12-31",
  "agencies": [
   {
    "id": "fsa",
@@ -13,6 +13,15 @@
    "status": "ok",
    "errors": [],
    "items": [
+    {
+     "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+     "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+     "date": "2026-12-28",
+     "first_seen": "2027-01-01",
+     "is_new": true,
+     "summary": "金融庁は令和8年12月28日、金融機関等に対し、年末年始の長期休暇に向けたサイバーセキュリティ対策の徹底を呼びかけました。休暇中は管理者の不在等で対応が遅れ、被害が拡大する恐れがあるため、経営陣の主導で対策状況を点検し、不備があれば是正することを求めています。また、事案発生時には速やかに金融庁・財務局へ報告するよう指示しています。NCOやIPAの注意喚起も踏まえた対応が必要です。",
+     "summary_status": "ok"
+    },
     {
      "title": "経営強化計画等の変更承認について公表しました。",
      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
@@ -138,15 +147,6 @@
      "is_new": false,
      "summary": "金融庁は、G-SIBおよびD-SIBに指定された金融機関に対し、自己資本比率規制に基づく資本賦課水準の変更を公表しました。対象はみずほ、三井住友、三菱UFJの各FG（1.5%から1.0%へ引下げ）、および三井住友トラスト、農林中金、大和証券G、野村HD（0.5%）です。この改正は、銀行持株会社に関する告示に基づき、令和8年12月31日から適用されます。",
      "summary_status": "ok"
-    },
-    {
-     "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
-     "url": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
-     "date": "2026-12-25",
-     "first_seen": "2026-12-26",
-     "is_new": false,
-     "summary": "金融庁が公表した、NISA利用者等に関わる基準の一部改正に関する文書です。NISAのつみたて投資枠における年齢要件が撤廃されることに伴い、「非課税口座に受け入れることができる上場株式等の範囲に関する基準」が一部改正されました。なお、施行日や具体的な変更時期については本ページに記載されていません。",
-     "summary_status": "ok"
     }
    ]
   },
@@ -164,7 +164,7 @@
      "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
      "date": "2026-12-30",
      "first_seen": "2026-12-31",
-     "is_new": true,
+     "is_new": false,
      "summary": null,
      "summary_status": "unavailable"
     },
@@ -834,7 +834,7 @@
      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
      "date": "2026-12-30",
      "first_seen": "2026-12-31",
-     "is_new": true,
+     "is_new": false,
      "summary": "本資料は、実務者や関心のある方向けに、日本銀行決済機構局が公表した「決済動向（2026年11月）」の統計データをまとめた公表文書です。\n\n日銀当座預金決済、国債振決口座振替決済、全銀システム、外為円決済、民間証券・デリバティブ清算機関、電子マネー、デビットカードなどの各種決済システムにおける2026年11月までの取引件数・金額等の実績計数や推移が掲載されています。既存制度の変更等を示すものではありません。",
      "summary_status": "ok"
     },
@@ -2985,5 +2985,5 @@
  "errors": [
   "消費者庁（公益通報）: https://www.caa.go.jp/news.rss -> not well-formed (invalid token): line 118, column 42"
  ],
- "summary_model": ""
+ "summary_model": "gemini-3.6-flash"
 }
